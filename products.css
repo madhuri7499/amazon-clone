@@ -1,0 +1,28 @@
+body{
+font-family: Arial;
+text-align:center;
+}
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.product{
+border:1px solid #ddd;
+padding:20px;
+width:200px;
+}
+
+.product img{
+width:100%;
+}
+
+button{
+background:#ffd814;
+border:none;
+padding:10px;
+cursor:pointer;
+}
